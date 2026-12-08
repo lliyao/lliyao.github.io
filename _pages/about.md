@@ -67,6 +67,12 @@ Applications will be reviewed on a rolling basis until the positions are filled.
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NatureCommun2026b</div><img src='' alt="sym" width="50%"></div></div>
+<div class='paper-box-text' markdown="1">
+- Lu, M.; Lv, H.; Zhang, J.; Xiong, L.; Ma, K.; Qin, Y.; Liu, Y.*; Li, Y.*; Yu, Z.*; A Distal Pseudoknot Stabilizes the Catalytically Competent Conformation of a Chimeric Hammerhead Ribozyme. J. Am. Chem. Soc. 2026 (accepted)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NatureCommun2025</div><img src='images/NatureCommun2025.png' alt="sym" width="50%"></div></div>
 <div class='paper-box-text' markdown="1">
 - Li, Y.; Wang, Y.; Geng, Y.; Liu, W.; Ye, F.; Chen, J. Z. Y. Hierarchical Ground-State Crystals Underlying Hertzian Quasicrystals. Nat. Commun. 2025, 16 (1), 11269. [[HTML]](https://doi.org/10.1038/s41467-025-66158-0)
@@ -95,6 +101,9 @@ Applications will be reviewed on a rolling basis until the positions are filled.
 
 
 # 📝 Full Publications 
+
+(24) Lu, M.; Lv, H.; Zhang, J.; Xiong, L.; Ma, K.; Qin, Y.; Liu, Y.; Li, Y.; Yu, Z.; A Distal Pseudoknot Stabilizes the Catalytically Competent Conformation of a Chimeric Hammerhead Ribozyme. J. Am. Chem. Soc. 2026 (accepted)
+
 (23) Shen, G.; Li, Y. Positive feedback loops in microtubule organization govern spontaneous cell polarization. Phys. Rev. E 2026. [[HTML]](https://doi.org/10.1103/x8h1-bpbc)
 
 (22) Yang, Y.; Kang, J.; Li, Y.; Ma, X. Mechanical Response of Colloidal Clusters under Uniaxial Tension. Soft Matter 2026, 22 (44), 7408-7420 [[HTML]](https://doi.org/10.1039/D6SM00587J)
