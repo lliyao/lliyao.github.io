@@ -67,7 +67,7 @@ Applications will be reviewed on a rolling basis until the positions are filled.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NatureCommun2026b</div><img src='' alt="sym" width="50%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JACS 2026</div><img src='' alt="sym" width="50%"></div></div>
 <div class='paper-box-text' markdown="1">
 - Lu, M.; Lv, H.; Zhang, J.; Xiong, L.; Ma, K.; Qin, Y.; Liu, Y.*; Li, Y.*; Yu, Z.*; A Distal Pseudoknot Stabilizes the Catalytically Competent Conformation of a Chimeric Hammerhead Ribozyme. J. Am. Chem. Soc. 2026 (accepted)
 </div>
