@@ -168,6 +168,10 @@ Applications will be reviewed on a rolling basis until the positions are filled.
 
 # 💬 Invited Talks
 2026:
+- 2026, Seminar, Eastern Institute of Technology, Ningbo, China 
+- 2026, Seminar, Zhejiang University, Hangzhou, China
+- 2026, Seminar, South China Normal University, Guangzhou, China
+- 2026, Seminar, The Hong Kong University of Science and Technology (GuangZhou), Guangzhou, China
 - 2026, Seminar, School of Physics, Sichuan University, Chengdu, China
 - 2026, Forum of Soft Matter Young Scientists, Chengdu, China
 - 2026, Soft Matter Theory and Simulation Conference, Beijing, China
